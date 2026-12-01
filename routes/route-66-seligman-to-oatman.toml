@@ -38,8 +38,8 @@ outline = [[-114.05, 37.0], [-109.05, 37.0], [-109.05, 31.33], [-111.07, 31.33],
 city = { name = "Phoenix", lat = 33.4484, lon = -112.0740 }
 
 [thumbnail]
-text = ["WILD BURROS", "ROUTE 66"]
-stop = "Oatman"
+text = ["THE LONGEST STRETCH", "ROUTE 66"]
+stop = "Hackberry General Store"
 photo = 0
 
 [up_next]
