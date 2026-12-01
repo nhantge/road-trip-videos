@@ -1,0 +1,148 @@
+# The longest remaining stretch of historic Route 66, Seligman to Kingman, then over Sitgreaves
+# Pass on the Oatman Highway to the old mining town of Oatman.
+
+title = "Route 66: Seligman to Oatman"
+series = "Arizona Road Trips"
+region = "Northwest Arizona"
+days = "1 to 2"
+best_season = "October to April"
+hook = [
+  "Where Route 66 was saved : Seligman",
+  "A gas station frozen in time : Hackberry General Store",
+  "Wild burros on Main Street : Oatman",
+]
+tips = [
+  "Seligman to Kingman is the longest unbroken stretch of old Route 66 left.",
+  "Sitgreaves Pass has tight hairpins and no guardrails. Long RVs should skip it.",
+  "Fill up in Kingman. There's no gas between Kingman and Oatman.",
+  "Summer is very hot. Carry plenty of water.",
+]
+
+[narration]
+hook = "Classic diners, a gas station frozen in time, and wild burros walking down Main Street! Today we're driving the longest stretch of old Route 66!"
+intro = "This is Route 66, from Seligman to Oatman: about 116 miles of the Mother Road. Stick around till the end for the full trip planner!"
+overview = "Here's the plan! We start in Seligman, then Grand Canyon Caverns, Hackberry and Kingman, and we finish in Oatman!"
+finale = "And that's the drive! About 116 miles of old Route 66, from Seligman to Oatman."
+planner = "Here's your trip planner, everything in one place. Pause and grab a screenshot!"
+end = "Thanks for riding along! Subscribe to Road Trip Atlas for more Arizona road trips, and next time we're climbing Mount Lemmon, from cactus to pine trees!"
+
+[voice]
+name = "Hope"
+voice_id = "tnSpp4vdxKPjI9w0GnoV"
+credit = "ElevenLabs voice \"Hope\""
+
+[inset]
+name = "Arizona"
+bounds = [-114.82, 31.33, -109.05, 37.0]
+outline = [[-114.05, 37.0], [-109.05, 37.0], [-109.05, 31.33], [-111.07, 31.33], [-114.81, 32.49], [-114.72, 32.72], [-114.47, 32.84], [-114.53, 33.03], [-114.70, 33.41], [-114.50, 34.0], [-114.13, 34.27], [-114.43, 34.80], [-114.63, 35.0], [-114.57, 35.65], [-114.74, 36.01], [-114.05, 36.19]]
+city = { name = "Phoenix", lat = 33.4484, lon = -112.0740 }
+
+[thumbnail]
+text = ["WILD BURROS", "ROUTE 66"]
+stop = "Oatman"
+photo = 0
+
+[up_next]
+title = "Mount Lemmon"
+subtitle = "Tucson's Sky Island Scenic Byway"
+miles = 26
+
+# ---------------------------------------------------------------------------
+
+[[stops]]
+name = "Seligman"
+lat = 35.3255
+lon = -112.8774
+elevation_ft = 5240
+tag = "START"
+photo_query = "Seligman Arizona"
+caption = "We start in Seligman, the birthplace of Historic Route 66!"
+fact = "A Seligman barber, Angel Delgadillo, helped get Route 66 named a historic highway in 1987."
+narration = "We're starting in Seligman! When the interstate bypassed this town, a local barber named Angel Delgadillo helped get Route 66 named a historic highway in 1987. That's why they call Seligman the birthplace of Historic Route 66!"
+[stops.info]
+"EAT" = "The Snow Cap Drive-In. Watch out for jokes."
+"SEE" = "Angel's barbershop and gift shop."
+
+[[stops]]
+name = "Grand Canyon Caverns"
+lat = 35.5280
+lon = -113.2310
+tag = "21 STORIES DOWN"
+road = "Route 66"
+miles = 25
+drive_time = "25 min"
+photo_query = "Grand Canyon Caverns"
+via = [[35.3800, -112.9700], [35.4500, -113.0600], [35.5000, -113.1500]]
+drive_caption = "Northwest on the old two-lane, just like the 1950s!"
+drive_fact = "The old Burma-Shave signs still line this stretch of Route 66."
+drive_narration = "Northwest on the old two-lane, past red and white Burma-Shave signs, just like the 1950s!"
+caption = "Grand Canyon Caverns: 21 stories underground!"
+fact = "You can sleep in a motel room 220 feet underground here."
+narration = "Grand Canyon Caverns! An elevator takes you 21 stories underground, and you can even spend the night in a motel room down there. It's the darkest, quietest room you'll ever sleep in!"
+[stops.info]
+"SEE" = "The guided cavern tour."
+"TIP" = "It's 56 degrees down there. Bring a jacket."
+
+[[stops]]
+name = "Hackberry General Store"
+lat = 35.3697
+lon = -113.7275
+elevation_ft = 3580
+tag = "FROZEN IN TIME"
+road = "Route 66"
+miles = 37
+drive_time = "40 min"
+photo_query = "Hackberry General Store"
+via = [{ name = "Peach Springs", lat = 35.5292, lon = -113.4255 }, { name = "Truxton", lat = 35.4867, lon = -113.5627 }, { name = "Valentine", lat = 35.4170, lon = -113.6620 }]
+drive_caption = "Through Peach Springs, home of the Hualapai Nation!"
+drive_fact = "Peach Springs is the capital of the Hualapai Nation."
+drive_narration = "Through Peach Springs, home of the Hualapai Nation, then down through Truxton and Valentine!"
+caption = "Hackberry General Store: a gas station frozen in time!"
+fact = "The store is packed with old gas pumps, signs and a classic red Corvette."
+narration = "This is the Hackberry General Store, an old gas station packed with vintage pumps, rusty signs, and a shiny red Corvette out front. It's like stepping back to 1957!"
+[stops.info]
+"SEE" = "The vintage cars and Route 66 memorabilia."
+"SHOP" = "Root beer and Route 66 souvenirs."
+
+[[stops]]
+name = "Kingman"
+lat = 35.1894
+lon = -114.0530
+elevation_ft = 3340
+tag = "HEART OF 66"
+road = "Route 66"
+miles = 27
+drive_time = "30 min"
+photo_query = "Kingman Arizona"
+via = [[35.3000, -113.8600], [35.2400, -113.9600]]
+drive_caption = "Southwest across the valley to Kingman!"
+drive_fact = "Kingman's Arizona Route 66 Museum is inside a 1907 power plant."
+drive_narration = "Southwest across the wide-open valley to Kingman!"
+caption = "Kingman: the heart of historic Route 66!"
+fact = "The Arizona Route 66 Museum is inside an old 1907 power plant."
+narration = "Welcome to Kingman! Stop at the Arizona Route 66 Museum, inside an old 1907 power plant. And fill up here, there's no gas from here to Oatman!"
+[stops.info]
+"SEE" = "The Arizona Route 66 Museum in the Powerhouse."
+"EAT" = "Mr. D'z Route 66 Diner."
+"TIP" = "Last gas before Oatman."
+
+[[stops]]
+name = "Oatman"
+lat = 35.0264
+lon = -114.3833
+elevation_ft = 2710
+tag = "WILD BURROS"
+road = "Oatman Hwy"
+miles = 27
+drive_time = "50 min"
+photo_query = "Oatman Arizona"
+via = [[35.1200, -114.1500], { name = "Cool Springs", lat = 35.0590, lon = -114.2650 }, { name = "Sitgreaves Pass", lat = 35.0330, lon = -114.3170, kind = "pass", elevation_ft = 3550 }, [35.0300, -114.3500]]
+drive_caption = "Over Sitgreaves Pass, hairpin after hairpin with no guardrails!"
+drive_fact = "Sitgreaves Pass tops out at about 3,550 feet."
+drive_narration = "Now the wild part! Past Cool Springs Station, and up and over Sitgreaves Pass, hairpin after hairpin, with no guardrails!"
+caption = "Oatman: wild burros walk right down Main Street!"
+fact = "Oatman's burros are descendants of the ones the old miners used."
+narration = "And we made it to Oatman, where wild burros walk right down Main Street! They're descendants of the burros the old gold miners used. Grab some burro chow and say hi!"
+[stops.info]
+"SEE" = "The burros, and the old Oatman Hotel."
+"TIP" = "Feed the burros only the hay pellets sold in town."

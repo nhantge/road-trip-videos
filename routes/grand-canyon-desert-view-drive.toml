@@ -1,0 +1,149 @@
+# Grand Canyon's Desert View Drive along the South Rim, from Mather Point past Grandview and Lipan
+# Point to the Desert View Watchtower, then down AZ 64 past the Little Colorado gorge to Cameron.
+
+title = "Grand Canyon's Desert View Drive"
+series = "Arizona Road Trips"
+region = "Grand Canyon South Rim"
+days = "1"
+best_season = "Year-round; spring and fall are best"
+hook = [
+  "Your first look at the Grand Canyon : Mather Point",
+  "The widest view on the South Rim : Lipan Point",
+  "A 70-foot stone watchtower on the rim : Desert View Watchtower",
+]
+tips = [
+  "Park entry is per vehicle and good for 7 days.",
+  "Desert View Drive is open year-round, but can close briefly after snow.",
+  "Lipan Point is one of the best sunrise and sunset spots.",
+  "Fill up in Tusayan or at Desert View. Gas is scarce east of the park.",
+]
+
+[narration]
+hook = "A mile deep and up to 18 miles wide! Today we're driving right along the rim of the Grand Canyon, from viewpoint to viewpoint!"
+intro = "This is Grand Canyon's Desert View Drive: about 54 miles from Mather Point to Cameron. Stick around till the end for the full trip planner!"
+overview = "Here's the plan! We start at Mather Point, then Grandview Point, Lipan Point and the Desert View Watchtower, and we finish in Cameron!"
+finale = "And that's the drive! About 54 miles along the rim of the Grand Canyon, from Mather Point to Cameron."
+planner = "Here's your trip planner, everything in one place. Pause and grab a screenshot!"
+end = "Thanks for riding along! Subscribe to Road Trip Atlas for more Arizona road trips, and next time we're driving the longest stretch of old Route 66!"
+
+[voice]
+name = "Hope"
+voice_id = "tnSpp4vdxKPjI9w0GnoV"
+credit = "ElevenLabs voice \"Hope\""
+
+[inset]
+name = "Arizona"
+bounds = [-114.82, 31.33, -109.05, 37.0]
+outline = [[-114.05, 37.0], [-109.05, 37.0], [-109.05, 31.33], [-111.07, 31.33], [-114.81, 32.49], [-114.72, 32.72], [-114.47, 32.84], [-114.53, 33.03], [-114.70, 33.41], [-114.50, 34.0], [-114.13, 34.27], [-114.43, 34.80], [-114.63, 35.0], [-114.57, 35.65], [-114.74, 36.01], [-114.05, 36.19]]
+city = { name = "Phoenix", lat = 33.4484, lon = -112.0740 }
+
+[thumbnail]
+text = ["A MILE DEEP", "GRAND CANYON RIM"]
+stop = "Lipan Point"
+photo = 0
+
+[up_next]
+title = "Route 66: Seligman to Oatman"
+subtitle = "Burros, diners and Sitgreaves Pass"
+miles = 116
+
+# ---------------------------------------------------------------------------
+
+[[stops]]
+name = "Mather Point"
+lat = 36.0617
+lon = -112.1077
+elevation_ft = 7120
+tag = "START"
+photo_query = "Mather Point"
+caption = "We start at Mather Point, on the South Rim of the Grand Canyon!"
+fact = "The Grand Canyon is 277 river miles long and about a mile deep."
+narration = "We're starting at Mather Point, and wow! The Grand Canyon is 277 river miles long and about a mile deep. For a lot of people, this is their very first look!"
+[stops.info]
+"SEE" = "Mather Point and the Rim Trail."
+"TIP" = "Start at the visitor center for maps and ranger talks."
+
+[[stops]]
+name = "Grandview Point"
+lat = 35.9988
+lon = -111.9875
+elevation_ft = 7400
+tag = "OLD MINING TRAIL"
+road = "Desert View Dr"
+miles = 11
+drive_time = "20 min"
+photo_query = "Grandview Point Grand Canyon"
+via = [[36.0500, -112.0800], { name = "Yaki Point", lat = 36.0560, lon = -112.0840 }, [36.0300, -112.0500], [36.0100, -112.0100]]
+drive_caption = "East on Desert View Drive, through the pines along the rim!"
+drive_fact = "Desert View Drive runs about 25 miles along the South Rim."
+drive_narration = "East on Desert View Drive, winding through the pines right along the rim!"
+caption = "Grandview Point: once home to a hotel on the rim!"
+fact = "Miners built the Grandview Trail in the 1890s to reach their copper mine."
+narration = "This is Grandview Point. In the 1890s, miners built a trail from here down to their copper mine, and later a hotel stood right on the rim. The view really is grand!"
+[stops.info]
+"HIKE" = "The top of the Grandview Trail. It's steep!"
+"TIP" = "Bring layers. The rim is cool even in summer."
+
+[[stops]]
+name = "Lipan Point"
+lat = 36.0329
+lon = -111.8521
+elevation_ft = 7360
+tag = "WIDEST VIEW"
+road = "Desert View Dr"
+miles = 10
+drive_time = "15 min"
+photo_query = "Lipan Point"
+via = [[36.0000, -111.9500], { name = "Moran Point", lat = 36.0098, lon = -111.9186 }, [36.0150, -111.8800]]
+drive_caption = "Past Moran Point, named for painter Thomas Moran!"
+drive_fact = "Thomas Moran's paintings helped make the Grand Canyon a national park."
+drive_narration = "Past Moran Point, named for the painter whose pictures helped make this a national park!"
+caption = "Lipan Point: the widest view on the South Rim!"
+fact = "From Lipan Point you can see a long stretch of the Colorado River."
+narration = "Lipan Point might be the best view of the whole drive! You can see a long stretch of the Colorado River winding through the bottom of the canyon. Come back here for sunset!"
+[stops.info]
+"SEE" = "The Colorado River and Unkar Delta below."
+"TIP" = "One of the best sunrise and sunset spots."
+
+[[stops]]
+name = "Desert View Watchtower"
+lat = 36.0441
+lon = -111.8264
+elevation_ft = 7440
+tag = "70-FOOT TOWER"
+road = "Desert View Dr"
+miles = 2
+drive_time = "5 min"
+photo_query = "Desert View Watchtower"
+via = [[36.0400, -111.8400]]
+drive_caption = "Almost there!"
+drive_fact = "Desert View is the easternmost viewpoint on the South Rim."
+drive_narration = "Just a few more minutes to the end of the drive!"
+caption = "The Desert View Watchtower, 70 feet tall on the rim!"
+fact = "Architect Mary Colter designed the Watchtower, finished in 1932."
+narration = "And here's the Desert View Watchtower! Architect Mary Colter designed it, and it was finished in 1932. Climb to the top, and look for the Hopi murals painted inside."
+[stops.info]
+"SEE" = "The murals and the view from the top floor."
+"TIP" = "Gas, snacks and restrooms at Desert View."
+
+[[stops]]
+name = "Cameron"
+lat = 35.8758
+lon = -111.4135
+elevation_ft = 4200
+tag = "NAVAJO NATION"
+road = "AZ 64"
+miles = 31
+drive_time = "40 min"
+photo_query = "Cameron Trading Post"
+via = [[36.0100, -111.7500], [35.9600, -111.6400], { name = "Little Colorado Gorge", lat = 35.9213, lon = -111.5583 }, [35.8950, -111.4800]]
+drive_caption = "Down off the plateau, past the Little Colorado River Gorge!"
+drive_fact = "The road drops more than 3,000 feet from the rim to Cameron."
+drive_narration = "Now we leave the park and drop more than 3,000 feet off the plateau, past the deep, narrow gorge of the Little Colorado River!"
+caption = "Cameron: an old trading post on the Navajo Nation!"
+fact = "The Cameron Trading Post opened in 1916."
+narration = "We made it to Cameron, on the Navajo Nation! The trading post here opened in 1916. Grab a Navajo taco and browse the rugs and jewelry. What a drive!"
+[stops.info]
+"EAT" = "A Navajo taco at the trading post."
+"SHOP" = "Rugs, pottery and jewelry."
+"TIP" = "Stop at the Little Colorado River Gorge overlook."

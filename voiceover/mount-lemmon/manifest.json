@@ -1,0 +1,19 @@
+{
+  "voice": "Hope (ElevenLabs tnSpp4vdxKPjI9w0GnoV)",
+  "model": "eleven_v3",
+  "hook": "79332dc103",
+  "intro": "0cc7a79ef2",
+  "overview": "27458844d0",
+  "stop-0": "880733e869",
+  "drive-1": "42a208b42b",
+  "stop-1": "2f943be057",
+  "drive-2": "0abed1e47e",
+  "stop-2": "a6aa971311",
+  "drive-3": "5116966b96",
+  "stop-3": "1f23d4c5ca",
+  "drive-4": "83098a49b4",
+  "stop-4": "61f03bdaf1",
+  "finale": "6fb8e1ab27",
+  "planner": "3505725f1d",
+  "end": "f32a37acb4"
+}

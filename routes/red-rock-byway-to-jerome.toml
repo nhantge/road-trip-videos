@@ -1,0 +1,148 @@
+# Sedona's Red Rock Scenic Byway (AZ 179) from Bell Rock past the Chapel of the Holy Cross into
+# Sedona, then AZ 89A across the Verde Valley to Cottonwood and up to Jerome.
+
+title = "Red Rock Scenic Byway to Jerome"
+series = "Arizona Road Trips"
+region = "Sedona and the Verde Valley"
+days = "1 to 2"
+best_season = "March to May, September to November"
+hook = [
+  "A chapel built into the red rock : Chapel of the Holy Cross",
+  "Wine country in the desert : Cottonwood",
+  "A ghost town hanging off a mountain : Jerome",
+]
+tips = [
+  "Park at Bell Rock early. The lots fill by mid-morning.",
+  "The Chapel lot is small. Use the shuttle or go early.",
+  "Jerome's streets are steep and parking is tight. Park once and walk.",
+  "Get a Red Rock Pass for most Sedona trailheads.",
+]
+
+[narration]
+hook = "Giant red rock towers, a chapel built right into a cliff, and a ghost town hanging off the side of a mountain!"
+intro = "This is the Red Rock Scenic Byway to Jerome: about 34 miles from Bell Rock to Jerome. Stick around till the end for the full trip planner!"
+overview = "Here's the plan! We start at Bell Rock, then the Chapel of the Holy Cross, Sedona and Cottonwood, and we finish in Jerome!"
+finale = "And that's the drive! About 34 miles from the red rocks of Sedona to the old mining town of Jerome."
+planner = "Here's your trip planner, everything in one place. Pause and grab a screenshot!"
+end = "Thanks for riding along! Subscribe to Road Trip Atlas for more Arizona road trips, and next time we're driving the rim of the Grand Canyon!"
+
+[voice]
+name = "Hope"
+voice_id = "tnSpp4vdxKPjI9w0GnoV"
+credit = "ElevenLabs voice \"Hope\""
+
+[inset]
+name = "Arizona"
+bounds = [-114.82, 31.33, -109.05, 37.0]
+outline = [[-114.05, 37.0], [-109.05, 37.0], [-109.05, 31.33], [-111.07, 31.33], [-114.81, 32.49], [-114.72, 32.72], [-114.47, 32.84], [-114.53, 33.03], [-114.70, 33.41], [-114.50, 34.0], [-114.13, 34.27], [-114.43, 34.80], [-114.63, 35.0], [-114.57, 35.65], [-114.74, 36.01], [-114.05, 36.19]]
+city = { name = "Phoenix", lat = 33.4484, lon = -112.0740 }
+
+[thumbnail]
+text = ["GHOST TOWN ON A CLIFF", "RED ROCK TO JEROME"]
+stop = "Chapel of the Holy Cross"
+photo = 0
+
+[up_next]
+title = "Grand Canyon's Desert View Drive"
+subtitle = "Along the South Rim to Cameron"
+miles = 54
+
+# ---------------------------------------------------------------------------
+
+[[stops]]
+name = "Bell Rock"
+lat = 34.7957
+lon = -111.7625
+elevation_ft = 4300
+tag = "START"
+photo_query = "Bell Rock Sedona"
+caption = "We start at Bell Rock, on the Red Rock Scenic Byway!"
+fact = "The Red Rock Scenic Byway is one of America's All-American Roads."
+narration = "We're starting at Bell Rock, right on Highway 179, the Red Rock Scenic Byway. It's one of America's All-American Roads, and you'll see why in about ten seconds!"
+[stops.info]
+"HIKE" = "Bell Rock Pathway, easy and flat."
+"TIP" = "Courthouse Butte is right next door."
+
+[[stops]]
+name = "Chapel of the Holy Cross"
+lat = 34.8326
+lon = -111.7665
+tag = "BUILT INTO THE ROCK"
+road = "AZ 179"
+miles = 3
+drive_time = "10 min"
+photo_query = "Chapel of the Holy Cross Sedona"
+via = [[34.8100, -111.7640]]
+drive_caption = "North on 179, between towering red buttes!"
+drive_fact = "Red rock buttes line both sides of the byway."
+drive_narration = "North on 179, with giant red buttes towering on both sides!"
+caption = "The Chapel of the Holy Cross, built right into the red rock!"
+fact = "The chapel was finished in 1956."
+narration = "Look up! The Chapel of the Holy Cross is built right into the red rock, with a giant cross set into its front wall. It was finished in 1956, and the view from the doors is incredible."
+[stops.info]
+"SEE" = "The view from the chapel doors."
+"TIP" = "Free to visit. Be respectful, it's a working chapel."
+
+[[stops]]
+name = "Sedona"
+lat = 34.8697
+lon = -111.7610
+elevation_ft = 4350
+tag = "RED ROCK COUNTRY"
+road = "AZ 179"
+miles = 3
+drive_time = "10 min"
+photo_query = "Cathedral Rock Sedona"
+via = [[34.8500, -111.7700], { name = "Tlaquepaque", lat = 34.8640, lon = -111.7620 }]
+drive_caption = "Past Tlaquepaque and into town!"
+drive_fact = "Tlaquepaque is an arts village built to look like an old Mexican town."
+drive_narration = "Past Tlaquepaque, an arts village built to look like an old Mexican town, and into Sedona!"
+caption = "Sedona: red rocks in every direction!"
+fact = "Sedona is named after Sedona Schnebly, wife of the town's first postmaster."
+narration = "Welcome to Sedona! The town is named after Sedona Schnebly, the wife of its first postmaster. Watch for Cathedral Rock, one of the most photographed spots in Arizona!"
+[stops.info]
+"SEE" = "Cathedral Rock and sunset from Airport Mesa."
+"EAT" = "Uptown Sedona's cafes and patios."
+
+[[stops]]
+name = "Cottonwood"
+lat = 34.7392
+lon = -112.0099
+elevation_ft = 3310
+tag = "VERDE VALLEY WINE"
+road = "AZ 89A"
+miles = 19
+drive_time = "30 min"
+photo_query = "Cottonwood Arizona"
+via = [{ name = "Airport Mesa", lat = 34.8530, lon = -111.7860 }, [34.8300, -111.8500], [34.7900, -111.9100], [34.7550, -111.9700]]
+drive_caption = "West on 89A, out across the Verde Valley!"
+drive_fact = "The Verde Valley is home to more than 20 wineries and tasting rooms."
+drive_narration = "West on 89A, out of the red rocks and across the wide-open Verde Valley!"
+caption = "Cottonwood: wine country in the desert!"
+fact = "Old Town Cottonwood is lined with wine tasting rooms."
+narration = "Welcome to Cottonwood! Old Town is lined with wine tasting rooms, because yes, the Verde Valley is wine country. Grab lunch and stretch your legs!"
+[stops.info]
+"SEE & DO" = "Tasting rooms on Main Street."
+"OUTDOORS" = "Dead Horse Ranch State Park, on the Verde River."
+
+[[stops]]
+name = "Jerome"
+lat = 34.7489
+lon = -112.1138
+elevation_ft = 5066
+tag = "GHOST TOWN ON A MOUNTAIN"
+road = "AZ 89A"
+miles = 9
+drive_time = "20 min"
+photo_query = "Jerome Arizona"
+via = [{ name = "Clarkdale", lat = 34.7711, lon = -112.0579 }, [34.7600, -112.0900], [34.7520, -112.1050]]
+drive_caption = "Through Clarkdale, and up the side of Cleopatra Hill!"
+drive_fact = "The road climbs about 1,700 feet from Cottonwood to Jerome."
+drive_narration = "Through Clarkdale, then up, up, up the side of Cleopatra Hill, with hairpin turns all the way!"
+caption = "Jerome: a ghost town hanging off a mountain!"
+fact = "Jerome's old jail slid more than 200 feet downhill."
+narration = "And here's Jerome! A hundred years ago, this copper town had around 15,000 people. Then the mines closed, and it nearly became a ghost town. The ground is so steep, the old jail actually slid more than 200 feet downhill!"
+[stops.info]
+"SEE" = "The Sliding Jail and Jerome State Historic Park."
+"EAT" = "Lunch with a view across the whole Verde Valley."
+"TIP" = "Park once and explore on foot."

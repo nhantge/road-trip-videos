@@ -1,0 +1,143 @@
+# Tucson's Sky Island Scenic Byway (the Catalina Highway) up Mount Lemmon, from saguaro desert to
+# fir forest: Babad Do'ag, Windy Point, Ski Valley and Summerhaven.
+
+title = "Mount Lemmon"
+series = "Arizona Road Trips"
+region = "Tucson"
+days = "1"
+best_season = "Year-round; spring and fall are best"
+hook = [
+  "Hoodoos and a view over Tucson : Windy Point Vista",
+  "The southernmost ski area in the US : Mt. Lemmon Ski Valley",
+  "Giant cookies at 7,800 feet : Summerhaven",
+]
+tips = [
+  "It can be 20 to 30 degrees cooler at the top. Bring a jacket.",
+  "There's no gas on the mountain. Fill up in Tucson.",
+  "Watch for cyclists on the climb, especially on weekends.",
+  "In winter, check the road status. Snow can close the upper highway.",
+]
+
+[narration]
+hook = "From giant saguaro cactus to snowy pine forest, in just one drive! They say climbing Mount Lemmon is like driving from Mexico to Canada!"
+intro = "This is Mount Lemmon: about 26 miles up the Sky Island Scenic Byway, right out of Tucson. Stick around till the end for the full trip planner!"
+overview = "Here's the plan! We start in Tucson, then Babad Do'ag, Windy Point and the Ski Valley, and we finish in Summerhaven!"
+finale = "And that's the drive! About 26 miles and more than 5,000 feet up Mount Lemmon, from the desert to the pines."
+planner = "Here's your trip planner, everything in one place. Pause and grab a screenshot!"
+end = "Thanks for riding along! Subscribe to Road Trip Atlas for more Arizona road trips, and I'll see you on the next one!"
+
+[voice]
+name = "Hope"
+voice_id = "tnSpp4vdxKPjI9w0GnoV"
+credit = "ElevenLabs voice \"Hope\""
+
+[inset]
+name = "Arizona"
+bounds = [-114.82, 31.33, -109.05, 37.0]
+outline = [[-114.05, 37.0], [-109.05, 37.0], [-109.05, 31.33], [-111.07, 31.33], [-114.81, 32.49], [-114.72, 32.72], [-114.47, 32.84], [-114.53, 33.03], [-114.70, 33.41], [-114.50, 34.0], [-114.13, 34.27], [-114.43, 34.80], [-114.63, 35.0], [-114.57, 35.65], [-114.74, 36.01], [-114.05, 36.19]]
+city = { name = "Phoenix", lat = 33.4484, lon = -112.0740 }
+
+[thumbnail]
+text = ["CACTUS TO PINES", "MOUNT LEMMON"]
+stop = "Windy Point Vista"
+photo = 0
+
+# ---------------------------------------------------------------------------
+
+[[stops]]
+name = "Tucson"
+lat = 32.3110
+lon = -110.7400
+elevation_ft = 2900
+tag = "START"
+photo_query = "Saguaro National Park East"
+caption = "We start at the bottom of the Catalina Highway, among the saguaros!"
+fact = "Saguaros can grow more than 40 feet tall and live over 150 years."
+narration = "We're starting at the bottom of the Catalina Highway, just outside Tucson, surrounded by giant saguaro cactus. Some of these are more than a hundred years old!"
+[stops.info]
+"EAT" = "Breakfast in Tucson before the climb."
+"TIP" = "Fill up here. There's no gas on the mountain."
+
+[[stops]]
+name = "Babad Do'ag Vista"
+lat = 32.3270
+lon = -110.7130
+elevation_ft = 3600
+tag = "FROG MOUNTAIN"
+road = "Catalina Hwy"
+miles = 3
+drive_time = "5 min"
+photo_query = "Catalina Highway"
+via = [[32.3180, -110.7280]]
+drive_caption = "Up into the Santa Catalina Mountains!"
+drive_fact = "Mount Lemmon is a sky island, a forested mountain rising out of the desert."
+drive_narration = "Up we go, into the Santa Catalina Mountains, one of Arizona's sky islands!"
+caption = "Babad Do'ag: Frog Mountain!"
+fact = "Babad Do'ag is the Tohono O'odham name for these mountains. It means Frog Mountain."
+narration = "First stop, Babad Do'ag Vista! That's the Tohono O'odham name for these mountains, and it means Frog Mountain. Look back over the whole Tucson valley!"
+[stops.info]
+"SEE" = "The view back over Tucson."
+"TIP" = "Saguaros grow right up to the overlook."
+
+[[stops]]
+name = "Windy Point Vista"
+lat = 32.3632
+lon = -110.7149
+elevation_ft = 6580
+tag = "HOODOOS"
+road = "Catalina Hwy"
+miles = 11
+drive_time = "25 min"
+photo_query = "Windy Point Mount Lemmon"
+via = [{ name = "Molino Basin", lat = 32.3368, lon = -110.6890 }, [32.3480, -110.6950], [32.3580, -110.7050]]
+drive_caption = "Past Molino Basin, as the cactus turns to oak!"
+drive_fact = "The road climbs through as many life zones as a drive from Mexico to Canada."
+drive_narration = "Past Molino Basin, and watch the plants change! The cactus turns to oak, and the oak turns to pine!"
+caption = "Windy Point: hoodoos and a view for miles!"
+fact = "Windy Point sits about 6,600 feet up, over 3,000 feet above Tucson."
+narration = "This is Windy Point Vista! Tall rock towers called hoodoos stand all around, and Tucson spreads out more than 3,000 feet below. Come back at sunset, or at night for the city lights!"
+[stops.info]
+"SEE" = "The hoodoos and the view over Tucson."
+"TIP" = "Great at sunset, and for city lights at night."
+
+[[stops]]
+name = "Mt. Lemmon Ski Valley"
+lat = 32.4375
+lon = -110.7851
+elevation_ft = 8200
+tag = "SOUTHERNMOST SKIING"
+road = "Catalina Hwy"
+miles = 10
+drive_time = "25 min"
+photo_query = "Mount Lemmon"
+via = [[32.3780, -110.7150], [32.3980, -110.7070], [32.4200, -110.7300], [32.4350, -110.7600]]
+drive_caption = "Into the tall pines, past Rose Canyon!"
+drive_fact = "Mount Lemmon is named for botanist Sara Lemmon, who climbed it in 1881."
+drive_narration = "Higher still, past Rose Canyon and into the tall pines and firs!"
+caption = "Mt. Lemmon Ski Valley: skiing near Tucson!"
+fact = "It's the southernmost ski area in the United States."
+narration = "Skiing, near Tucson? Yes! Mount Lemmon Ski Valley is the southernmost ski area in the whole United States. In summer, ride the lift for views from the top!"
+[stops.info]
+"SEE & DO" = "Skiing in winter, lift rides in summer."
+"TIP" = "Snow depends on the year. Check before you go."
+
+[[stops]]
+name = "Summerhaven"
+lat = 32.4436
+lon = -110.7612
+elevation_ft = 7840
+tag = "TOP OF THE MOUNTAIN"
+road = "Catalina Hwy"
+miles = 2
+drive_time = "5 min"
+photo_query = "Summerhaven Arizona"
+via = [[32.4400, -110.7720]]
+drive_caption = "Down into the little village of Summerhaven!"
+drive_fact = "Summerhaven can be 20 to 30 degrees cooler than Tucson."
+drive_narration = "And down into the little mountain village of Summerhaven!"
+caption = "Summerhaven: giant cookies at 7,800 feet!"
+fact = "Summerhaven is often 20 to 30 degrees cooler than Tucson."
+narration = "Welcome to Summerhaven, a tiny village in the pines, often 20 to 30 degrees cooler than Tucson. Grab a giant cookie at the Cookie Cabin. You earned it!"
+[stops.info]
+"EAT" = "A giant cookie at the Cookie Cabin."
+"HIKE" = "Marshall Gulch, a cool, shady trail."

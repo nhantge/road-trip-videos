@@ -1,0 +1,149 @@
+# Flagstaff to Sedona on AZ 89A: down the switchbacks into Oak Creek Canyon, past the West Fork
+# and Slide Rock, and out into Sedona's red rocks.
+
+title = "Flagstaff to Sedona"
+series = "Arizona Road Trips"
+region = "Northern Arizona"
+days = "1"
+best_season = "Year-round; fall color in late October"
+hook = [
+  "Switchbacks down from the pines : Oak Creek Vista",
+  "An 80-foot natural water slide : Slide Rock State Park",
+  "Red rock everywhere you look : Sedona",
+]
+tips = [
+  "Oak Creek Canyon parking fills early on weekends. Start before 9 am.",
+  "Slide Rock and the West Fork charge for parking. Bring cash or a card.",
+  "Pack water shoes for Slide Rock and the West Fork creek crossings.",
+  "The switchbacks below Oak Creek Vista are tight. Take them slow.",
+]
+
+[narration]
+hook = "From cool pine forest to red rock desert in just 30 miles! Hairpin switchbacks, a natural water slide, and Sedona's famous red rocks!"
+intro = "This is Flagstaff to Sedona: about 30 miles down through Oak Creek Canyon. Stick around till the end for the full trip planner!"
+overview = "Here's the plan! We start in Flagstaff, then Oak Creek Vista, the West Fork, Slide Rock, and we finish in Sedona!"
+finale = "And that's the drive! About 30 miles from the pines of Flagstaff to the red rocks of Sedona."
+planner = "Here's your trip planner, everything in one place. Pause and grab a screenshot!"
+end = "Thanks for riding along! Subscribe to Road Trip Atlas for more Arizona road trips, and next time we're taking the Red Rock Scenic Byway to Jerome!"
+
+[voice]
+name = "Hope"
+voice_id = "tnSpp4vdxKPjI9w0GnoV"
+credit = "ElevenLabs voice \"Hope\""
+
+[inset]
+name = "Arizona"
+bounds = [-114.82, 31.33, -109.05, 37.0]
+outline = [[-114.05, 37.0], [-109.05, 37.0], [-109.05, 31.33], [-111.07, 31.33], [-114.81, 32.49], [-114.72, 32.72], [-114.47, 32.84], [-114.53, 33.03], [-114.70, 33.41], [-114.50, 34.0], [-114.13, 34.27], [-114.43, 34.80], [-114.63, 35.0], [-114.57, 35.65], [-114.74, 36.01], [-114.05, 36.19]]
+city = { name = "Phoenix", lat = 33.4484, lon = -112.0740 }
+
+[thumbnail]
+text = ["PINES TO RED ROCK", "OAK CREEK CANYON"]
+stop = "Sedona"
+photo = 0
+
+[up_next]
+title = "Red Rock Scenic Byway to Jerome"
+subtitle = "Bell Rock to a ghost town on a mountain"
+miles = 34
+
+# ---------------------------------------------------------------------------
+
+[[stops]]
+name = "Flagstaff"
+lat = 35.1983
+lon = -111.6513
+elevation_ft = 6910
+tag = "START"
+photo_query = "Flagstaff Arizona"
+caption = "We start in Flagstaff, almost 7,000 feet up in the pines!"
+fact = "Flagstaff was the world's first International Dark Sky City."
+narration = "We're starting in Flagstaff, almost 7,000 feet up in the pines. This was the world's first International Dark Sky City, and Pluto was discovered right here at Lowell Observatory!"
+[stops.info]
+"SEE" = "Lowell Observatory, where Pluto was found in 1930."
+"EAT" = "Breakfast downtown, on old Route 66."
+
+[[stops]]
+name = "Oak Creek Vista"
+lat = 35.0095
+lon = -111.7365
+elevation_ft = 6400
+tag = "CANYON RIM"
+road = "AZ 89A"
+miles = 15
+drive_time = "25 min"
+photo_query = "Oak Creek Vista"
+via = [[35.1600, -111.6800], [35.1100, -111.6950], [35.0550, -111.7200]]
+drive_caption = "South on 89A, through the ponderosa pines!"
+drive_fact = "This is part of the largest ponderosa pine forest in North America."
+drive_narration = "South on Highway 89A, through one of the largest ponderosa pine forests on Earth!"
+caption = "Oak Creek Vista: the whole canyon below you!"
+fact = "Oak Creek Canyon is about 12 miles long and up to 2,000 feet deep."
+narration = "Pull over at Oak Creek Vista! The whole canyon opens up below you, and you can see the road zigzagging down the wall. Navajo artists sell jewelry right here at the overlook."
+[stops.info]
+"SEE" = "The switchbacks from the overlook rail."
+"SHOP" = "Navajo jewelry and crafts at the overlook."
+
+[[stops]]
+name = "West Fork"
+lat = 34.9900
+lon = -111.7440
+elevation_ft = 5300
+tag = "CALL OF THE CANYON"
+road = "AZ 89A"
+miles = 3
+drive_time = "10 min"
+photo_query = "West Fork Oak Creek"
+via = [[35.0040, -111.7380], { name = "The Switchbacks", lat = 34.9990, lon = -111.7400 }, [34.9950, -111.7425]]
+drive_caption = "Down the switchbacks, about 1,000 feet in 3 miles!"
+drive_fact = "The switchbacks drop from the rim to the canyon floor."
+drive_narration = "Now the fun part! Hairpin after hairpin, straight down the canyon wall!"
+caption = "The West Fork: one of Arizona's favorite hikes!"
+fact = "Zane Grey set his novel The Call of the Canyon right here."
+narration = "At the bottom is the West Fork trail, one of the most loved hikes in Arizona. You'll hop back and forth across the creek between towering canyon walls, and in late October, the maples turn bright red and gold."
+[stops.info]
+"HIKE" = "West Fork Trail, about 3 miles each way."
+"TIP" = "Lots of creek crossings. Wear shoes that can get wet."
+
+[[stops]]
+name = "Slide Rock State Park"
+lat = 34.9436
+lon = -111.7527
+elevation_ft = 4930
+tag = "NATURAL WATER SLIDE"
+road = "AZ 89A"
+miles = 3.5
+drive_time = "10 min"
+photo_query = "Slide Rock State Park"
+via = [[34.9700, -111.7500]]
+drive_caption = "Down the canyon, right beside Oak Creek!"
+drive_fact = "Oak Creek runs the whole length of the canyon beside the road."
+drive_narration = "Down the canyon, with Oak Creek splashing along right beside the road!"
+caption = "Slide Rock: an 80-foot natural water slide!"
+fact = "Slide Rock was once an apple farm, and apples still grow here."
+narration = "Time to get wet at Slide Rock State Park! Oak Creek has worn the sandstone into an 80-foot natural water slide. And this used to be an apple farm, so you can still see the old orchards!"
+[stops.info]
+"SWIM" = "The slide is best from May to September."
+"TIP" = "Arrive early. The lot fills fast in summer."
+
+[[stops]]
+name = "Sedona"
+lat = 34.8697
+lon = -111.7610
+elevation_ft = 4350
+tag = "RED ROCK COUNTRY"
+road = "AZ 89A"
+miles = 7
+drive_time = "15 min"
+photo_query = "Sedona Arizona"
+via = [[34.9100, -111.7450], { name = "Midgley Bridge", lat = 34.8862, lon = -111.7445 }]
+drive_caption = "Out of the canyon, and into the red rocks!"
+drive_fact = "Sedona's rocks get their red color from iron oxide, which is basically rust."
+drive_narration = "Over Midgley Bridge, and suddenly the red rocks are everywhere!"
+caption = "Welcome to Sedona, red rock country!"
+fact = "Even Sedona's McDonald's has turquoise arches instead of gold."
+narration = "Welcome to Sedona! Those glowing red rocks get their color from iron oxide. Here's a fun one: the town is so serious about its views, even the McDonald's has turquoise arches!"
+[stops.info]
+"SEE" = "Sunset from Airport Mesa."
+"EAT" = "Uptown Sedona's cafes, with red rock views."
+"TIP" = "Get a Red Rock Pass to park at most trailheads."
