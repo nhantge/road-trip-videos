@@ -6,17 +6,17 @@ Same steps as `examples/denver-to-ouray/UPLOAD.md`; the details for this episode
 |---|---|
 | Video | `grand-canyon-desert-view-drive.mp4` |
 | Thumbnail | `thumbnail.jpg` |
-| Description | `description.txt` (3,773 characters; the timestamps become chapters) |
+| Description | `description.txt` (4,000 characters; the timestamps become chapters) |
 | Subtitles | `captions.srt` |
 | Short | `short.mp4`, with its title and caption in `short.txt` |
 
 **Title** (under 100 characters):
 
-> Grand Canyon's Desert View Drive: Along the South Rim to Cameron | Arizona
+> Grand Canyon's Desert View Drive: Every South Rim Viewpoint, Tusayan to Cameron | Arizona
 
 **Tags:**
 
-> Grand Canyon, Desert View Drive, South Rim, Mather Point, Grandview Point, Lipan Point, Desert View Watchtower, Cameron Trading Post, Arizona road trip, scenic drive, road trip planning
+> Grand Canyon, Desert View Drive, South Rim, Tusayan, Yavapai Point, Mather Point, Grandview Point, Moran Point, Lipan Point, Navajo Point, Desert View Watchtower, Little Colorado River Gorge, Cameron Trading Post, Arizona road trip, scenic drive, road trip planning
 
 **Audience:** not made for kids. **Category:** Travel & Events.
 

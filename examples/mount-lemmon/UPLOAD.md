@@ -6,7 +6,7 @@ Same steps as `examples/denver-to-ouray/UPLOAD.md`; the details for this episode
 |---|---|
 | Video | `mount-lemmon.mp4` |
 | Thumbnail | `thumbnail.jpg` |
-| Description | `description.txt` (3,105 characters; the timestamps become chapters) |
+| Description | `description.txt` (3,378 characters; the timestamps become chapters) |
 | Subtitles | `captions.srt` |
 | Short | `short.mp4`, with its title and caption in `short.txt` |
 
@@ -16,7 +16,7 @@ Same steps as `examples/denver-to-ouray/UPLOAD.md`; the details for this episode
 
 **Tags:**
 
-> Mount Lemmon, Catalina Highway, Sky Island Scenic Byway, Tucson, Babad Do'ag, Windy Point, Mt. Lemmon Ski Valley, Summerhaven, Arizona road trip, scenic drive, road trip planning
+> Mount Lemmon, Catalina Highway, Sky Island Scenic Byway, Tucson, Babad Do'ag, Molino Basin, Seven Cataracts, Windy Point, Rose Canyon Lake, Mt. Lemmon Ski Valley, Summerhaven, Marshall Gulch, Arizona road trip, scenic drive, road trip planning
 
 **Audience:** not made for kids. **Category:** Travel & Events.
 
