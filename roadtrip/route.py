@@ -107,6 +107,7 @@ class Route:
     rim_road: bool = False  # road runs along cliff tops: sample the terrain at the line itself
     flat: bool = False      # near sea level (coasts, Keys): no terrain sampling, no elevation stats
     numbers: list = field(default_factory=list)  # [{value, label, note}] stat cards for flat routes
+    spotlights: int = 2     # stops whose photo grows over the map; long episodes use 3 or 4
     places: list = field(default_factory=list)
 
     @property
@@ -284,7 +285,7 @@ STOP_KEYS = {"name", "lat", "lon", "kind", "tag", "elevation_ft", "caption", "fa
              "drive_caption", "drive_fact", "drive_narration", "sights"}
 SIGHT_KEYS = {"name", "note", "say", "lat", "lon", "photo_query", "photos"}
 ROUTE_KEYS = {"title", "series", "region", "days", "best_season", "hook", "tips", "narration",
-              "inset", "up_next", "thumbnail", "voice", "rim_road", "flat", "numbers", "stops"}
+              "inset", "up_next", "thumbnail", "voice", "rim_road", "flat", "numbers", "spotlights", "stops"}
 
 
 def load_route(path):
@@ -333,7 +334,7 @@ def load_route(path):
         narration=data.get("narration", {}), inset=data.get("inset", {}), up_next=data.get("up_next", {}),
         thumbnail=data.get("thumbnail", {}), voice=data.get("voice", {}),
         rim_road=bool(data.get("rim_road", False)), flat=bool(data.get("flat", False)),
-        numbers=data.get("numbers", []),
+        numbers=data.get("numbers", []), spotlights=int(data.get("spotlights", 2)),
     )
 
 

@@ -110,8 +110,15 @@ class Renderer:
         want = self.route.thumbnail.get("stop")
         first = next((g for g in segs if self.route.stops[g.stop].name == want), None) \
             or max(segs, key=lambda g: (len(self.photos[g.stop]), g.stop))
+        # Two spotlights by default; long episodes (route `spotlights = N`) get more, spread out
+        # by always adding the stop farthest from the ones already picked.
+        want_n = int(getattr(self.route, "spotlights", 0) or 2)
+        picks = [first]
         rest = [g for g in segs if g is not first]
-        picks = [first] + ([max(rest, key=lambda g: abs(g.stop - first.stop))] if rest else [])
+        while rest and len(picks) < want_n:
+            nxt = max(rest, key=lambda g: (min(abs(g.stop - p.stop) for p in picks), g.stop))
+            picks.append(nxt)
+            rest.remove(nxt)
         return {g.id for g in picks}
 
     def spotlight(self, img, seg, t):

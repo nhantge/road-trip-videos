@@ -15,5 +15,7 @@
     "credit": "ElevenLabs voice \"Marie\"",
     "tempo": 1.0,
     "max_pause": 0.45
-  }
+  },
+  "description_limit": 4500,
+  "credits_url": "https://github.com/nhantge/road-trip-videos/blob/claude/sharp-wright-xey5e7/examples/{slug}/CREDITS.md"
 }

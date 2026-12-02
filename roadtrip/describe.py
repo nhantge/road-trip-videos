@@ -28,19 +28,49 @@ def chapters(route, segs, offset):
 
 
 YOUTUBE_LIMIT = 5000  # characters; YouTube also rejects "<" and ">"
+DEFAULT_TARGET = 4500  # leaves room to paste affiliate links before publishing
 
 
 def description(route, segs, offset, brand):
-    """YouTube description, kept under YouTube's 5,000-character limit."""
-    # Trim what the video already shows: first the per-stop see/eat/stay rows, then the
-    # notes on "worth a stop" sights (their names stay).
-    for details, notes in ((True, True), (False, True), (False, False)):
-        text = _description(route, segs, offset, brand, details=details, notes=notes)
-        if len(text) <= YOUTUBE_LIMIT:
+    """YouTube description, kept under brand["description_limit"] (default 4,500 characters,
+    leaving room for affiliate links; never over YouTube's 5,000).
+
+    What gets trimmed first: the photo credit list moves to a linked credits page
+    (brand["credits_url"], formatted with {slug}; see credits_page), then the per-stop
+    see/eat/stay rows, then the notes on "worth a stop" sights (their names stay).
+    """
+    limit = min(int(brand.get("description_limit", DEFAULT_TARGET)), YOUTUBE_LIMIT)
+    link = brand.get("credits_url", "").format(slug=route.slug) or None
+    steps = [(True, True, None)]
+    if link:
+        steps.append((True, True, link))
+    steps += [(False, True, link), (False, False, link)]
+    for details, notes, credits_link in steps:
+        text = _description(route, segs, offset, brand, details=details, notes=notes, credits_link=credits_link)
+        if len(text) <= limit:
             break
     else:
-        raise ValueError(f"description is {len(text)} characters; YouTube allows {YOUTUBE_LIMIT}")
+        raise ValueError(f"description is {len(text)} characters; the limit is {limit}")
     return text.replace("<", "(").replace(">", ")")
+
+
+def photo_credits(route):
+    credits = []
+    for st in route.stops:
+        for item in [st, *st.sights]:
+            for _, entry in pick_photos(item, limit=1 if item is not st else 4):
+                line = short_attribution(entry)
+                if line and line not in credits:
+                    credits.append(line)
+    return credits
+
+
+def credits_page(route, brand):
+    """Markdown page with every photo credit, for descriptions that link to it."""
+    lines = [f"# Photo credits: {route.title}", "",
+             f"Photos used in the {brand.get('channel', '')} episode \"{route.title}\".".replace("  ", " "), ""]
+    lines += [f"- {c}" for c in photo_credits(route)]
+    return "\n".join(lines) + "\n"
 
 
 def short_attribution(entry):
@@ -59,7 +89,7 @@ def short_attribution(entry):
         link = entry.get("page_url", "")
     return f'"{title}" by {author}, {entry.get("license", "")}, {link}'
 
-def _description(route, segs, offset, brand, details=True, notes=True):
+def _description(route, segs, offset, brand, details=True, notes=True, credits_link=None):
     lines = [f"{route.title} | {route.series}" if route.series else route.title, ""]
     bits = [f"{fmt_int(route.total_miles)} miles", f"{len(route.stops)} stops",
             f"about {fmt_minutes(route.total_drive_minutes)} of driving"]
@@ -86,14 +116,11 @@ def _description(route, segs, offset, brand, details=True, notes=True):
     lines.append("Mileage and drive times are approximate and don't include stops. "
                  "Check road conditions before you go.")
     lines.append("")
-    credits = []
-    for st in route.stops:
-        for item in [st, *st.sights]:
-            for _, entry in pick_photos(item, limit=1 if item is not st else 4):
-                line = short_attribution(entry)
-                if line and line not in credits:
-                    credits.append(line)
-    if credits:
+    credits = photo_credits(route)
+    if credits and credits_link:
+        lines += [f"PHOTO CREDITS: {len(credits)} photos, licensed CC BY / CC BY-SA / CC0 / Pixabay; "
+                  f"full credits at {credits_link}", ""]
+    elif credits:
         lines += ["PHOTO CREDITS"] + [f"- {c}" for c in credits] + [""]
     lines.append("CREDITS")
     lines.append(f"- Intro sting and outro music: {brand.get('music_credit', brand.get('channel', ''))}")

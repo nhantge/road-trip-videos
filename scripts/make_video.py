@@ -91,6 +91,7 @@ def main():
             print(f"  {st.name}: no usable photos, using illustrated placeholder", file=sys.stderr)
 
     (out / "description.txt").write_text(describe.description(route, segs, sting_dur, brand))
+    (out / "credits.md").write_text(describe.credits_page(route, brand))
     (out / "captions.srt").write_text(describe.srt(route, segs, sting_dur))
     (out / "voiceover_script.md").write_text(describe.voiceover_script(route, segs, sting_dur))
     (out / "timeline.json").write_text(json.dumps({

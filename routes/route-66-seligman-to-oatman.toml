@@ -1,11 +1,13 @@
-# The longest remaining stretch of historic Route 66, Seligman to Kingman, then over Sitgreaves
-# Pass on the Oatman Highway to the old mining town of Oatman.
+# Historic Route 66 across western Arizona, the long version: Williams, Ash Fork, Seligman, Grand
+# Canyon Caverns, Peach Springs, Hackberry, Kingman, Cool Springs, Sitgreaves Pass, Oatman, and down
+# to the Colorado River at Topock.
 
-title = "Route 66: Seligman to Oatman"
+title = "Route 66 in Arizona"
 series = "Arizona Road Trips"
-region = "Northwest Arizona"
-days = "1 to 2"
-best_season = "October to April"
+region = "Northern and Western Arizona"
+days = "2"
+best_season = "March to May and October to November; summers are very hot west of Kingman"
+spotlights = 4
 hook = [
   "Where Route 66 was saved : Seligman",
   "A gas station frozen in time : Hackberry General Store",
@@ -15,16 +17,17 @@ tips = [
   "Seligman to Kingman is the longest unbroken stretch of old Route 66 left.",
   "Sitgreaves Pass has tight hairpins and no guardrails. Long RVs should skip it.",
   "Fill up in Kingman. There's no gas between Kingman and Oatman.",
-  "Summer is very hot. Carry plenty of water.",
+  "Summer heat west of Kingman can top 110 degrees. Carry plenty of water.",
+  "Spend the night in Seligman or Kingman to split the drive.",
 ]
 
 [narration]
-hook = "Classic diners, a gas station frozen in time, and wild burros walking down Main Street! Today we're driving the longest stretch of old Route 66!"
-intro = "This is Route 66, from Seligman to Oatman: about 116 miles of the Mother Road. Stick around till the end for the full trip planner!"
-overview = "Here's the plan! We start in Seligman, then Grand Canyon Caverns, Hackberry and Kingman, and we finish in Oatman!"
-finale = "And that's the drive! About 116 miles of old Route 66, from Seligman to Oatman."
+hook = "Classic diners, neon motels, a gas station frozen in time, a 1920s mountain pass with no guardrails, and wild burros walking down Main Street! Today we're driving Route 66 all the way across western Arizona, from the pines of Williams to the Colorado River. Let's hit the road!"
+intro = "This is Route 66 in Arizona: about 183 miles and eleven stops, from Williams to Topock on the California line, including the longest unbroken stretch of the Mother Road left in America. I'll show you where to eat, where to stay, and when to go. And stick around till the end for the full trip planner!"
+overview = "Here's the plan! We start in Williams, then Ash Fork, Seligman, Grand Canyon Caverns, Peach Springs, Hackberry and Kingman. Then it's the wild part: Cool Springs, Sitgreaves Pass and Oatman. And we finish at the Colorado River, in Topock!"
+finale = "And that's the drive! About 183 miles of old Route 66, from Williams to the Colorado River, with neon signs, classic diners, mountain switchbacks and a whole lot of burros."
 planner = "Here's your trip planner, everything in one place. Pause and grab a screenshot!"
-end = "Thanks for riding along! Subscribe to Road Trip Atlas for more Arizona road trips, and next time we're climbing Mount Lemmon, from cactus to pine trees!"
+end = "Thanks for riding along! If this helped you plan your trip, hit subscribe for more Arizona road trips, and next time we're climbing Mount Lemmon, from giant cactus to snowy pines!"
 
 [voice]
 name = "Hope"
@@ -45,24 +48,67 @@ photo = 0
 [up_next]
 title = "Mount Lemmon"
 subtitle = "Tucson's Sky Island Scenic Byway"
-miles = 26
+miles = 27
 
 # ---------------------------------------------------------------------------
+
+[[stops]]
+name = "Williams"
+lat = 35.2495
+lon = -112.1910
+elevation_ft = 6766
+tag = "START"
+photo_query = "Williams Arizona"
+caption = "We start in Williams, the last Route 66 town bypassed by the interstate!"
+fact = "Williams was the last Route 66 town bypassed by Interstate 40, in 1984."
+narration = "We're starting in Williams, up in the pines at almost 7,000 feet. Williams was the very last town on Route 66 to be bypassed by Interstate 40, way back in 1984, and downtown still looks the part, with neon signs, old motels, and classic diners. It's also the home of the Grand Canyon Railway, which takes you to the South Rim by train. For breakfast, grab a table at one of the diners on the main drag, and if you're arriving the night before, there are plenty of retro motels to choose from. Here's a tip: if you can, come in spring or fall. Summer west of Kingman can top 110 degrees, and in winter, Williams sometimes gets snow!"
+[stops.info]
+"STAY" = "Retro motels downtown, and the Grand Canyon Railway Hotel."
+"EAT" = "Classic diners on Route 66."
+"SEE" = "The Grand Canyon Railway depot."
+
+[[stops]]
+name = "Ash Fork"
+lat = 35.2250
+lon = -112.4840
+elevation_ft = 5144
+tag = "FLAGSTONE CAPITAL"
+road = "I-40"
+miles = 19
+drive_time = "20 min"
+photo_query = "Ash Fork Arizona"
+via = [[35.2400, -112.2800], [35.2300, -112.3900]]
+drive_caption = "West out of the pines, down toward the high desert!"
+drive_fact = "Some of this stretch of Route 66 now lies under Interstate 40."
+drive_narration = "West out of the pines and down toward the high desert. Parts of old Route 66 lie under the interstate here, so we'll hop on I-40 for a few miles. Don't worry, the real old road is coming up soon! Look back to the east on a clear day, and you might spot the San Francisco Peaks behind you, Arizona's highest mountains."
+caption = "Ash Fork: the Flagstone Capital of the USA!"
+fact = "Ash Fork calls itself the Flagstone Capital of the USA."
+narration = "Welcome to Ash Fork, the self-proclaimed Flagstone Capital of the USA! The flat sandstone quarried around here ends up on patios and walls all over the country, and you'll see big stacks of it as you drive through town. Look for the Route 66 museum and the old gas stations along the main street. It's a quick stop, but a great place to stretch your legs and grab a photo with a vintage car or two. Ash Fork also had one of the grand old Harvey House hotels on the railroad, and the town still celebrates its Route 66 history every year."
+[stops.info]
+"SEE" = "Old gas stations and vintage cars on the main street."
+"TIP" = "A quick photo stop."
 
 [[stops]]
 name = "Seligman"
 lat = 35.3255
 lon = -112.8774
 elevation_ft = 5240
-tag = "START"
+tag = "BIRTHPLACE OF HISTORIC 66"
+road = "Route 66"
+miles = 23
+drive_time = "25 min"
 photo_query = "Seligman Arizona"
-photos = ["pixabay-2472502.jpg", "pixabay-2714933.jpg", "pixabay-1635616.jpg"]
-caption = "We start in Seligman, the birthplace of Historic Route 66!"
+via = [[35.2700, -112.6200], { name = "Crookton Road", lat = 35.2950, lon = -112.7300 }]
+drive_caption = "Onto the real old road at Crookton Road!"
+drive_fact = "At Crookton Road, the old two-lane Route 66 splits off from the interstate."
+drive_narration = "At the Crookton Road exit, we finally leave the interstate behind and pick up the old two-lane Route 66. Watch for the red and white Burma-Shave signs along the shoulder. They tell a little rhyme, one sign at a time!"
+caption = "Seligman: where Route 66 was saved!"
 fact = "A Seligman barber, Angel Delgadillo, helped get Route 66 named a historic highway in 1987."
-narration = "We're starting in Seligman! When the interstate bypassed this town, a local barber named Angel Delgadillo helped get Route 66 named a historic highway in 1987. That's why they call Seligman the birthplace of Historic Route 66!"
+narration = "Welcome to Seligman! When the interstate bypassed this town, business dried up almost overnight. So a local barber named Angel Delgadillo got people together, and in 1987, Arizona named Route 66 a historic highway. That's why Seligman is called the birthplace of Historic Route 66! Stop by Angel's barbershop and gift shop, and grab lunch at the Snow Cap Drive-In, where the staff love to play jokes, so watch out for the fake mustard bottle. Seligman's classic motels also make a great overnight stop. Fun fact: the folks at Pixar visited Seligman while they were researching the movie Cars, and you'll probably see why!"
 [stops.info]
 "EAT" = "The Snow Cap Drive-In. Watch out for jokes."
 "SEE" = "Angel's barbershop and gift shop."
+"STAY" = "Classic Route 66 motels on Main Street."
 
 [[stops]]
 name = "Grand Canyon Caverns"
@@ -73,17 +119,39 @@ road = "Route 66"
 miles = 25
 drive_time = "25 min"
 photo_query = "Grand Canyon Caverns"
-photos = ["flickr-49067687376.jpg", "flickr-49067894247.jpg", "flickr-49067166628.jpg"]
 via = [[35.3800, -112.9700], [35.4500, -113.0600], [35.5000, -113.1500]]
-drive_caption = "Northwest on the old two-lane, just like the 1950s!"
-drive_fact = "The old Burma-Shave signs still line this stretch of Route 66."
-drive_narration = "Northwest on the old two-lane, past red and white Burma-Shave signs, just like the 1950s!"
+drive_caption = "Northwest on the longest stretch of old 66 left!"
+drive_fact = "Seligman to Kingman is the longest unbroken stretch of Route 66 left."
+drive_narration = "Now we're on it: the longest unbroken stretch of the original Route 66 left anywhere, all the way to Kingman. It's wide-open ranch country out here, with long straight roads and big skies. The land out here belongs to big cattle ranches, so watch for cows near the road."
 caption = "Grand Canyon Caverns: 21 stories underground!"
 fact = "You can sleep in a motel room 220 feet underground here."
-narration = "Grand Canyon Caverns! An elevator takes you 21 stories underground, and you can even spend the night in a motel room down there. It's the darkest, quietest room you'll ever sleep in!"
+narration = "Grand Canyon Caverns! An elevator takes you 21 stories down into one of the largest dry caverns in the country. Guided tours walk you through huge rooms of rock, and you can even spend the night in a motel room down there. It's the darkest, quietest room you'll ever sleep in! Up top, there's a restaurant, a regular motel and a campground, and it stays a cool 56 degrees down below, even in the middle of summer. Out by the highway, look for the giant green dinosaur, a Route 66 roadside classic."
 [stops.info]
 "SEE" = "The guided cavern tour."
+"STAY" = "The underground suite, or the motel up top."
 "TIP" = "It's 56 degrees down there. Bring a jacket."
+
+[[stops]]
+name = "Peach Springs"
+lat = 35.5292
+lon = -113.4255
+elevation_ft = 4790
+tag = "HUALAPAI NATION"
+road = "Route 66"
+miles = 12
+drive_time = "15 min"
+photo_query = "Peach Springs Arizona"
+via = [[35.5350, -113.3200]]
+drive_caption = "West to Peach Springs, on the Hualapai Reservation!"
+drive_fact = "Peach Springs is the tribal capital of the Hualapai Nation."
+drive_narration = "Just a few more miles west, and we're on the Hualapai Reservation."
+caption = "Peach Springs: home of the Hualapai Nation!"
+fact = "The Hualapai Nation runs Grand Canyon West and the Skywalk."
+narration = "This is Peach Springs, the tribal capital of the Hualapai Nation. The Hualapai, the People of the Tall Pines, have lived in this part of the Grand Canyon country for centuries. They also run Grand Canyon West, home of the glass Skywalk that sticks out over the canyon. The Hualapai Lodge here is a comfortable place to stay, with a restaurant serving hearty food, and it's also where river trips down the Colorado begin. Peach Springs also has the old Peach Springs Trading Post building, a nice bit of Route 66 history right on the main road."
+[stops.info]
+"STAY" = "The Hualapai Lodge."
+"EAT" = "The lodge restaurant."
+"SEE" = "Grand Canyon West and the Skywalk, a side trip."
 
 [[stops]]
 name = "Hackberry General Store"
@@ -92,17 +160,16 @@ lon = -113.7275
 elevation_ft = 3580
 tag = "FROZEN IN TIME"
 road = "Route 66"
-miles = 37
-drive_time = "40 min"
+miles = 25
+drive_time = "30 min"
 photo_query = "Hackberry General Store"
-photos = ["pixabay-1916025.jpg", "pixabay-1639469.jpg", "pixabay-398686.jpg"]
-via = [{ name = "Peach Springs", lat = 35.5292, lon = -113.4255 }, { name = "Truxton", lat = 35.4867, lon = -113.5627 }, { name = "Valentine", lat = 35.4170, lon = -113.6620 }]
-drive_caption = "Through Peach Springs, home of the Hualapai Nation!"
-drive_fact = "Peach Springs is the capital of the Hualapai Nation."
-drive_narration = "Through Peach Springs, home of the Hualapai Nation, then down through Truxton and Valentine!"
+via = [{ name = "Truxton", lat = 35.4867, lon = -113.5627 }, { name = "Valentine", lat = 35.4170, lon = -113.6620 }]
+drive_caption = "Down through Truxton and Valentine!"
+drive_fact = "Tiny towns like Truxton grew up to serve Route 66 travelers."
+drive_narration = "Down through the tiny towns of Truxton and Valentine, which grew up to serve Route 66 travelers back in the day. Keep an eye out for old motel signs and abandoned gas stations along the road."
 caption = "Hackberry General Store: a gas station frozen in time!"
 fact = "The store is packed with old gas pumps, signs and a classic red Corvette."
-narration = "This is the Hackberry General Store, an old gas station packed with vintage pumps, rusty signs, and a shiny red Corvette out front. It's like stepping back to 1957!"
+narration = "This is the Hackberry General Store, and it's one of the most photographed stops on all of Route 66! It's an old gas station packed with vintage pumps, rusty signs, license plates, and a shiny red Corvette parked out front. Inside, you can grab an ice-cold root beer and some Route 66 souvenirs. Walk around back, too, because there are old trucks and treasures everywhere you look. It's like stepping back to 1957! The store sits all alone in the desert, so plan to take your time here."
 [stops.info]
 "SEE" = "The vintage cars and Route 66 memorabilia."
 "SHOP" = "Root beer and Route 66 souvenirs."
@@ -117,18 +184,60 @@ road = "Route 66"
 miles = 27
 drive_time = "30 min"
 photo_query = "Kingman Arizona"
-photos = ["pixabay-2661820.jpg", "pixabay-3780258.jpg"]
 via = [[35.3000, -113.8600], [35.2400, -113.9600]]
 drive_caption = "Southwest across the valley to Kingman!"
 drive_fact = "Kingman's Arizona Route 66 Museum is inside a 1907 power plant."
-drive_narration = "Southwest across the wide-open valley to Kingman!"
+drive_narration = "Southwest across the wide-open Hualapai Valley, with mountains on both sides, to the biggest town on the trip. This valley used to be a big ranching area, and you can still see corrals and windmills along the way."
 caption = "Kingman: the heart of historic Route 66!"
 fact = "The Arizona Route 66 Museum is inside an old 1907 power plant."
-narration = "Welcome to Kingman! Stop at the Arizona Route 66 Museum, inside an old 1907 power plant. And fill up here, there's no gas from here to Oatman!"
+narration = "Welcome to Kingman, the heart of Historic Route 66! Stop at the Arizona Route 66 Museum, inside an old power plant built in 1907, where you can walk through the whole history of the road. Kingman has plenty of hotels, so it's a great place to spend the night. For dinner, grab a burger and a shake at a classic Route 66 diner downtown. And before you leave, fill up the tank, because there's no gas between here and Oatman! Kingman is also the hometown of actor Andy Devine, and the main street through town is named after him. Look for the big steam locomotive on display in the park across from the museum."
 [stops.info]
 "SEE" = "The Arizona Route 66 Museum in the Powerhouse."
-"EAT" = "Mr. D'z Route 66 Diner."
+"EAT" = "Burgers and shakes at a downtown diner."
+"STAY" = "Plenty of hotels. A good overnight stop."
 "TIP" = "Last gas before Oatman."
+
+[[stops]]
+name = "Cool Springs"
+lat = 35.0590
+lon = -114.2650
+tag = "1920s GAS STATION"
+road = "Oatman Hwy"
+miles = 20
+drive_time = "25 min"
+photo_query = "Cool Springs Station"
+via = [[35.1300, -114.1300], [35.0900, -114.2100]]
+drive_caption = "Onto the Oatman Highway, into the Black Mountains!"
+drive_fact = "This stretch of Route 66 was bypassed in 1952 by an easier route."
+drive_narration = "Now we turn onto the Oatman Highway, the original 1920s alignment of Route 66, heading straight into the rugged Black Mountains. In 1952, a new, easier highway bypassed this stretch, which is exactly why it's still so wild today."
+caption = "Cool Springs Station: a rebuilt 1920s gas station!"
+fact = "The old station was rebuilt after it was blown up for a movie."
+narration = "This is Cool Springs Station, a little stone gas station from the 1920s that sits all alone at the foot of the mountains. Here's the crazy part: the ruins were blown up on purpose for a Hollywood action movie in the 1990s! Years later, it was lovingly rebuilt, and today it's a tiny museum and gift shop. It's a perfect photo stop before the road starts to climb. From here, look up at Thimble Butte, the rocky peak towering over the station."
+[stops.info]
+"SEE" = "The rebuilt station, museum and gift shop."
+"TIP" = "Hours vary, so the shop may be closed."
+
+[[stops]]
+name = "Sitgreaves Pass"
+lat = 35.0330
+lon = -114.3170
+elevation_ft = 3550
+kind = "pass"
+tag = "NO GUARDRAILS"
+road = "Oatman Hwy"
+miles = 4
+drive_time = "15 min"
+photo_query = "Sitgreaves Pass"
+via = [[35.0500, -114.2850], [35.0400, -114.3050]]
+drive_caption = "Hairpin after hairpin, with no guardrails!"
+drive_fact = "The climb to Sitgreaves Pass is a string of tight hairpin turns."
+drive_narration = "And now the wild part! Hairpin after hairpin, with steep drop-offs and no guardrails. Take it slow, use a low gear, and let faster drivers pass at the pullouts."
+caption = "Sitgreaves Pass: the top of the Black Mountains!"
+fact = "Sitgreaves Pass tops out at about 3,550 feet."
+narration = "We made it to the top of Sitgreaves Pass, about 3,550 feet up in the Black Mountains. In the early days of Route 66, some drivers were so scared of this climb that they hired locals to drive their cars over the pass for them! Pull over at the top and look back at the road twisting up the mountainside. On a clear day, you can see across three states, Arizona, California and Nevada."
+[stops.info]
+"SEE" = "The view back down the switchbacks."
+"TIP" = "Long RVs and trailers should skip this road."
 
 [[stops]]
 name = "Oatman"
@@ -137,17 +246,39 @@ lon = -114.3833
 elevation_ft = 2710
 tag = "WILD BURROS"
 road = "Oatman Hwy"
-miles = 27
-drive_time = "50 min"
+miles = 4
+drive_time = "15 min"
 photo_query = "Oatman Arizona"
-photos = ["flickr-26857569414.jpg", "flickr-27890767601.jpg", "flickr-28792155695.jpg"]
-via = [[35.1200, -114.1500], { name = "Cool Springs", lat = 35.0590, lon = -114.2650 }, { name = "Sitgreaves Pass", lat = 35.0330, lon = -114.3170, kind = "pass", elevation_ft = 3550 }, [35.0300, -114.3500]]
-drive_caption = "Over Sitgreaves Pass, hairpin after hairpin with no guardrails!"
-drive_fact = "Sitgreaves Pass tops out at about 3,550 feet."
-drive_narration = "Now the wild part! Past Cool Springs Station, and up and over Sitgreaves Pass, hairpin after hairpin, with no guardrails!"
+via = [[35.0300, -114.3500]]
+drive_caption = "Down the other side, into Oatman!"
+drive_fact = "Oatman was a booming gold-mining town in the 1910s."
+drive_narration = "Down the other side, past old mine shafts dotting the hills, into one of the best little towns in the West."
 caption = "Oatman: wild burros walk right down Main Street!"
 fact = "Oatman's burros are descendants of the ones the old miners used."
-narration = "And we made it to Oatman, where wild burros walk right down Main Street! They're descendants of the burros the old gold miners used. Grab some burro chow and say hi!"
+narration = "And here's Oatman, where wild burros walk right down Main Street! They're descendants of the burros the old gold miners used, and they'll happily say hi if you buy a bag of burro chow in town. Oatman was a booming gold-mining town a hundred years ago, and the old wooden storefronts are still here. Grab lunch in the historic Oatman Hotel, where the walls are covered in signed dollar bills, and on weekends, watch for a staged Wild West gunfight right in the street!"
 [stops.info]
 "SEE" = "The burros, and the old Oatman Hotel."
+"EAT" = "Lunch in the Oatman Hotel restaurant."
 "TIP" = "Feed the burros only the hay pellets sold in town."
+
+[[stops]]
+name = "Topock"
+lat = 34.7186
+lon = -114.4875
+elevation_ft = 500
+tag = "THE COLORADO RIVER"
+road = "Oatman Hwy"
+miles = 24
+drive_time = "30 min"
+photo_query = "Topock Arizona"
+via = [[34.9500, -114.4200], { name = "Golden Shores", lat = 34.7800, lon = -114.4800 }]
+drive_caption = "Down through the desert to the Colorado River!"
+drive_fact = "The road drops more than 2,000 feet from Oatman to the river."
+drive_narration = "Down through the desert, past the Golden Shores, more than 2,000 feet below Oatman, to the end of Route 66 in Arizona."
+caption = "Topock: Route 66 crosses the Colorado River into California!"
+fact = "The old Route 66 bridge here appeared in the 1940 film The Grapes of Wrath."
+narration = "We made it to Topock, on the Colorado River, where Route 66 crosses into California! The old steel arch bridge here once carried Route 66 over the river, and it even appears in the 1940 film The Grapes of Wrath. Today, the river is a great place to cool off, with boat rentals, beaches and a wildlife refuge full of birds. It's the perfect end to a trip across Arizona on the Mother Road. What a drive! If you're continuing on, Route 66 picks up again in California at Needles, just across the river."
+[stops.info]
+"SEE" = "The old arch bridge over the Colorado River."
+"DO" = "Boating and paddling on the river."
+"TIP" = "Summer here is extremely hot. Go early in the day."

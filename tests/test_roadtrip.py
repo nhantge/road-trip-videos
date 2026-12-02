@@ -106,6 +106,17 @@ class TimelineTests(unittest.TestCase):
             self.assertLessEqual(len(text), describe.YOUTUBE_LIMIT, name)
             self.assertNotRegex(text, "[<>]")
 
+    def test_long_descriptions_link_out_photo_credits(self):
+        route = R.load_route(ROUTE.parent / "denver-to-ouray.toml").build(terrain=None)
+        segs, _, _ = timeline.layout(route, use_voiceover=False)
+        brand = {"music_credit": "x", "description_limit": 1500, "credits_url": "https://example.com/{slug}/CREDITS.md"}
+        text = describe.description(route, segs, 2.6, brand)
+        self.assertLessEqual(len(text), 1500)
+        self.assertIn("https://example.com/denver-to-ouray/CREDITS.md", text)
+        page = describe.credits_page(route, brand)
+        for line in describe.photo_credits(route):
+            self.assertIn(line, page)
+
     def test_drive_progress_is_smooth_and_monotonic(self):
         p = [scenes.drive_progress(t) for t in np.linspace(0, 1, 501)]
         self.assertAlmostEqual(p[0], 0)
